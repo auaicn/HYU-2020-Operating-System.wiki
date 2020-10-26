@@ -22,12 +22,12 @@
 
 ---
 
-Overview
+<h2> Overview </h2>
+<h3> Basic LWP Operations </h3>
 
-<h2> Basic LWP Operations </h2>
-1. <h3> thread_create() Implementation </h3>
-1. <h3> thread_join() Implementation </h3>
-1. <h3> thread_exit() Implementation </h3>
+1. thread_create() Implementation   
+2. thread_join() Implementation    
+3. thread_exit() Implementation    
 
 ---
 
@@ -148,7 +148,8 @@ if(p->state == ZOMBIE){
 ---
 
 <h2> Reimplmentation of Project 1 : MLFQ, STRIDE scheduling method.  </h2>
-`'ticks'` variable is reachable at any code that includes `"defs.h"`  and so does `proc.c:boost()`, because it is also declared there.  
+`'ticks'` variable is reachable at any code that includes `"defs.h"`  and so does `proc.c:boost()`, because it is also declared there.   
+
 Since `ptable` is not visible at `trap.c`, I implemented boosting method done in `proc.c:scheduler()` before deciding next process in Project 1,  
 Incrementing ticks, checking if ticks divisible by boosting period is more clearer.  
 ![image](/uploads/189c1d3defe410ad8bdaa55d58498090/image.png)  

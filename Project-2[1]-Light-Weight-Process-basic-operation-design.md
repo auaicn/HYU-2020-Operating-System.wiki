@@ -1,12 +1,15 @@
+# Overview
+## 1. Process / Thread  
 
-<h2>1. Process / Thread  </h2>  
 • Write briefly about Process and Thread.   
 • Write briefly about context switching in both sides.   
-<h2>2. POSIX thread : Write briefly about pthread library.  </h2>
+## 2. POSIX thread : Write briefly about pthread library. 
+
 • int pthread_create(pthread_t *thread, const pthread_attr_t *attr, void *(*start_routine)(void *),void *arg);   
 • int pthread_join(pthread_t thread, void **ret_val);   
 • void pthread_exit(void *ret_val);   
 <h2>3. Design Basic LWP Operations for xv6  </h2>
+
 • Write down your understanding of milestone 2.  
 • Write a rough design for Milestone 2.  
   

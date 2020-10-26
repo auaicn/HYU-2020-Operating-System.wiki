@@ -1,15 +1,19 @@
 <h2> Notes.. </h2>  
 
-2020.06 (During Semester)  
-*I want my source code scored late with at most 70% of total score. I need my whole souce code to be changed.*  
+#### 2020.06 (During Semester)  
+
+__Below Solved but not implemented.__  
+
+~~I want my source code scored late with at most 70% of total score. I need my whole souce code to be changed.~~  
 *Tried to design my own, but touched so many srcs to achieve some performance. I thought it would..*  
 *I detected some problems, but time lacks, as well as my understanding of xv6 is not sufficient.*  
-*Also I edited my project 1 implementation and it works fine now but, threads have some problems...*  
+*Also I edited my project __#1__(it's previous project) implementation and it works fine now with cleaner code but, threads have some problems...*  
 *my designs below, feeback is a little bit needed*  
 *No test is available for now. It seems.. eip points wrong (0xFFFFFFFF) or start_routine although it is not working thread, but master thread.*  
-*Sometimes master thread calls thread_exit() esp may not be set well*
+*Sometimes master thread calls `thread_exit()` -> esp(register) may not be set well ?*
 
-2020.10.26 (After Semester)  
+#### 2020.10.26 (After Semester)  
+
 the problem (above) I realized doing project 3 (file system, and it was concerned with the problem) was  
 > not specifying return statement of function.  
 
@@ -49,9 +53,9 @@ to gurantee the time quantom of scheduled process, and reduce overhead caused by
 If not finished it's alloted time, I directly returned from `trap.c`, no yield is called and thus no `sched()`, no scheduling by kernel(scheduler).  
 It was so much on performance, but a lot need to edit original source code.  
 
-<h3> Project2 </h3> 
+## Project2  
 
-<h3> create operation </h3>  
+### 1. pthread_create operation   
 
 First of all, some variables are need for thread.
 Thread has almost same structure with process. So I reused the sturcture with some added features.  
@@ -110,7 +114,7 @@ because in my implementation thread is not scheduled directly by scheduler, but 
 the thread enters forket without having ptable lock. so release is needed.  
 
 
-<h3> join operation </h3>  
+### 2. pthread_join operation  
 
 ```
 proc.c:thread_join()
@@ -158,13 +162,16 @@ also other threads, processes can wakeup the master thread.
 To prevent the case, one more loop is wrapped, the loop is broken when tid == theadid (argument) sends the signal.  
 
 
-<h3> exit operation </h3>  
+### 3. pthread_exit operation  
+
+
 much same with `proc.c:exit()` function.  
 closes open files, save return values for join operations in `master_thread -> ret_val` array.  
 do not cleanup or deallcate for now.  
 join operation would do it.  
 
-<h3> interaction with Project 1 </h3>
+<h2> Requirements </h2>  
+<h3> perfect interaction with Project 1 </h3>
 
 Implementing Project2, I **tried to avoid calling swtch directly from scheduler to thread.**  
 If a runnable process ( not thread ) is scheduled(selected in scheduler()) for time_quantom,  

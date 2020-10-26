@@ -1,5 +1,3 @@
-# MLFQ + Stride Scheduling MileStone 1
-
 ## Project Specification
 1. First step: MLFQ
  *  3-level feedback queue 

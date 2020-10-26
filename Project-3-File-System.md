@@ -2,11 +2,14 @@
 
 <h4> Milestone1  </h4>
 &emsp; Goal: Expand the maximum size of afile   
+
 <h4> Milestone2 </h4>
-&emsp; Goal : Implement the pread, pwrite system call  
-&emsp;• int pwrite(int fd, void* addr, int n, int off);  
-&emsp;• int pread(int fd, void* addr, int n, int off);  
+&emsp; Goal : Implement the pread, pwrite system call   
+
+&emsp;• int pwrite(int fd, void* addr, int n, int off);    
+&emsp;• int pread(int fd, void* addr, int n, int off);    
 <h4> Milestone3 </h4>
+
 &emsp; Goal: Implement the sync system call  
 &emsp;• int sync(void);  
 &emsp;• int get_log_num(void); //return log.lh.nvalue  

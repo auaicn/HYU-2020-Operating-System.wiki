@@ -14,14 +14,12 @@
 
 ## Overview
 
-1. MLFQ scheduling
- 1. 3-level feedback queue  
- 2. each level has different time quantum  
- 3. to make starvation free  
-2. Stride Scheduling
- 1. combining Stride scheduling with MLFQ
- 2. adsf
- 3. adsf
+1. MLFQ scheduling  
+1.1 3-level feedback queue  
+1.2 each level has different time quantum  
+1.3 to make starvation free  
+2. Stride Scheduling  
+2.1. combining Stride scheduling with MLFQ
 <br><br>
 
 ---

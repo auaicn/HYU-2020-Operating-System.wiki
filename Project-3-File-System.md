@@ -1,5 +1,3 @@
-<h1> Project 3: File System</h1>
-
 ### !!Notes Mile stone 1 and 2 is implemented, but not for 3.  
 
 <h4> Milestone1  </h4>

@@ -1,7 +1,6 @@
-<h1> Project 2 Light Weight Process Implementation </h1>  
-
 <h2> Notes.. </h2>  
 
+2020.06 (During Semester)  
 *I want my source code scored late with at most 70% of total score. I need my whole souce code to be changed.*  
 *Tried to design my own, but touched so many srcs to achieve some performance. I thought it would..*  
 *I detected some problems, but time lacks, as well as my understanding of xv6 is not sufficient.*  
@@ -9,6 +8,14 @@
 *my designs below, feeback is a little bit needed*  
 *No test is available for now. It seems.. eip points wrong (0xFFFFFFFF) or start_routine although it is not working thread, but master thread.*  
 *Sometimes master thread calls thread_exit() esp may not be set well*
+
+2020.10.26 (After Semester)  
+the problem (above) I realized doing project 3 (file system, and it was concerned with the problem) was  
+> not specifying return statement of function.  
+
+unlike normal C-programming, xv6 is strict to return specification for each function.  
+and does not automatically add `return 0;` to each function, if not added. explicit notation was mandatory.  
+Not doing so, I thought it was my mistake in other parts and could not figure it out.  
 
 ---
 

@@ -1,7 +1,5 @@
-# MLFQ + Stride Scheduling MileStone 2
-
 ## Project Specification
-1. First step: MLFQ
+1. First step: MLFQ - only scheduler
  *  3-level feedback queue 
  * Each level of queue adopts Round Robin policy with different time quantum.
  * Each queue has different time allotment.
